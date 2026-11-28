@@ -13,3 +13,4 @@ This project is an HR Analytics project developed using Microsoft Power BI.
 
 ## How to Open
 Download the `.pbix` file and open it using Microsoft Power BI Desktop.
+This project is uploaded and managed using Git and GitHub.
